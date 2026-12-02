@@ -1,0 +1,17 @@
+{
+ "corpus": "ch/vaud/acts",
+ "path": "switzerland/vaud/acts",
+ "acts": 594,
+ "future_branch": "futur",
+ "publisher": "Etat de Vaud, Base législative vaudoise (BLV)",
+ "name": "Vaud",
+ "code": "CH-VD",
+ "language": "fr",
+ "coverage": "594 acts, 2088 dated versions from 1831-12-06 to 2026-10-01",
+ "history": "in-force",
+ "history_from": "1831-12-06",
+ "record_to": "2026-10-30",
+ "checked_on": "2026-10-30",
+ "record_note": "Publisher: Etat de Vaud, Base législative vaudoise (BLV).",
+ "in_force_trailer": "In-force"
+}
